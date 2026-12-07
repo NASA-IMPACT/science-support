@@ -1,7 +1,9 @@
 sha,message,author,committer,url,total_changes,organization,repository
+aff5ae7db17bd2b7ecbc330650c2e6e6ecd4486c,Remove packages that are already included (#83),Julia Signell,GitHub,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/commit/aff5ae7db17bd2b7ecbc330650c2e6e6ecd4486c,3,NASA-IMPACT,pangeo-notebook-veda-image
 1e71a4baa0c9238dd97291654c94a49919027b63,Update base image to 2026.10.21 (#79),Julia Signell,GitHub,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/commit/1e71a4baa0c9238dd97291654c94a49919027b63,602,NASA-IMPACT,pangeo-notebook-veda-image
 5b04b288dd78c5c2f659c0874a42fc7e6aba7913,Only build images on push events and cancel running jobs when a new o…,Julia Signell,GitHub,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/commit/5b04b288dd78c5c2f659c0874a42fc7e6aba7913,11,NASA-IMPACT,pangeo-notebook-veda-image
 e64167cd2b6143898408950e3a30cea279b976d8,Static typing for popular accessors (#11087),Julia Signell,GitHub,https://github.com/pydata/xarray/commit/e64167cd2b6143898408950e3a30cea279b976d8,214,pydata,xarray
+028f6ae47761572beca38a5d2592219a9d54fcb1,feat: Make it easier to turn off auto migration (#1863),Julia Signell,GitHub,https://github.com/stac-utils/pystac/commit/028f6ae47761572beca38a5d2592219a9d54fcb1,258,stac-utils,pystac
 eae55c4e821a546a8996413ae1baad2b05434ed5,Update release-please PR footer to have note about manual release (#1…,Julia Signell,GitHub,https://github.com/stac-utils/pystac/commit/eae55c4e821a546a8996413ae1baad2b05434ed5,1,stac-utils,pystac
 5c93622db744f6b59872ddc0d25bfb28a90ed15b,fix: Don't raise if extensions don't have local schema (#1858),Julia Signell,GitHub,https://github.com/stac-utils/pystac/commit/5c93622db744f6b59872ddc0d25bfb28a90ed15b,52,stac-utils,pystac
 bdb31b3957530d05158d7aba3a5271d436f973d2,Remove trailing comma in json (#1853),Julia Signell,GitHub,https://github.com/stac-utils/pystac/commit/bdb31b3957530d05158d7aba3a5271d436f973d2,2,stac-utils,pystac

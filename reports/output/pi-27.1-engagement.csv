@@ -1,12 +1,24 @@
 number,title,type,url,engagement_kinds,created_at,updated_at,organization,repository,contributor
 79,Update base image to 2026.10.21,PullRequest,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/79,"comment,review",2026-10-14T18:29:41Z,2026-10-26T14:43:41Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
 82,Include maap jupyter extensions,Issue,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/issues/82,opened,2026-11-05T21:31:29Z,2026-11-05T21:31:29Z,NASA-IMPACT,pangeo-notebook-veda-image,jsignell
+83,Remove packages that are already included,PullRequest,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/83,"comment,review",2026-11-17T20:17:04Z,2026-12-04T15:22:24Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
+85,Update the pangeo image to include Panel fix,Issue,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/issues/85,"comment,opened",2026-12-02T18:43:05Z,2026-12-03T21:44:35Z,NASA-IMPACT,pangeo-notebook-veda-image,jsignell
+7639,svd_compressed() fails for complex input,Issue,https://github.com/dask/dask/issues/7639,comment,2021-05-10T11:07:32Z,2026-12-05T20:32:08Z,dask,dask,jsignell
 9245,Client API docs showing on Futures page (documentation),Issue,https://github.com/dask/dask/issues/9245,comment,2022-07-06T21:23:24Z,2026-11-13T12:39:06Z,dask,dask,jsignell
-679,Add useful Python library for satellite imagery and GIS visualization,Issue,https://github.com/pangeo-data/pangeo-docker-images/issues/679,comment,2026-10-16T20:47:16Z,2026-10-22T14:01:05Z,pangeo-data,pangeo-docker-images,jsignell
+12224,Propagate contextvars to worker threads; catch warnings in 3.14t,PullRequest,https://github.com/dask/dask/pull/12224,comment,2026-01-06T17:58:31Z,2026-12-01T17:06:05Z,dask,dask,jsignell
+571,Pixi as an alternative to conda-lock,Issue,https://github.com/pangeo-data/pangeo-docker-images/issues/571,comment,2024-08-06T18:19:36Z,2026-12-04T15:28:16Z,pangeo-data,pangeo-docker-images,jsignell
+675,Discontinue ml-notebook image?,Issue,https://github.com/pangeo-data/pangeo-docker-images/issues/675,comment,2026-10-10T02:24:22Z,2026-12-01T22:06:12Z,pangeo-data,pangeo-docker-images,jsignell
+679,Add useful Python library for satellite imagery and GIS visualization,Issue,https://github.com/pangeo-data/pangeo-docker-images/issues/679,comment,2026-10-16T20:47:16Z,2026-12-07T02:15:40Z,pangeo-data,pangeo-docker-images,jsignell
+681,Add libgdal-jp2openjpeg driver to pangeo-notebook,PullRequest,https://github.com/pangeo-data/pangeo-docker-images/pull/681,"comment,review",2026-10-27T22:38:56Z,2026-12-03T18:00:01Z,pangeo-data,pangeo-docker-images,jsignell
+682,Update pangeo-notebook metapackage version to 2026.10.29 + tensorflow x86_64_v2,PullRequest,https://github.com/pangeo-data/pangeo-docker-images/pull/682,"comment,review",2026-10-30T00:22:06Z,2026-12-02T15:28:05Z,pangeo-data,pangeo-docker-images,jsignell
+684,Require panel>=1.11.2,PullRequest,https://github.com/pangeo-data/pangeo-docker-images/pull/684,"comment,review",2026-12-01T12:53:25Z,2026-12-02T19:32:17Z,pangeo-data,pangeo-docker-images,jsignell
 11078,Improve IDE/Editor Support for External Accessors,Issue,https://github.com/pydata/xarray/issues/11078,comment,2026-01-09T19:07:15Z,2026-11-12T22:33:50Z,pydata,xarray,jsignell
+11963,Release v2026.12.0,PullRequest,https://github.com/pydata/xarray/pull/11963,"comment,review",2026-12-01T08:51:13Z,2026-12-03T09:08:35Z,pydata,xarray,jsignell
 55,Need to add `file` extension recommendations,Issue,https://github.com/radiantearth/stac-best-practices/issues/55,comment,2026-10-06T21:57:43Z,2026-11-15T19:09:15Z,radiantearth,stac-best-practices,jsignell
 56,Discourage placeholder datetimes,PullRequest,https://github.com/radiantearth/stac-best-practices/pull/56,comment,2026-10-12T18:27:14Z,2026-10-19T18:38:47Z,radiantearth,stac-best-practices,jsignell
 1235,Separate media type for STAC?,Issue,https://github.com/radiantearth/stac-spec/issues/1235,comment,2023-06-07T09:09:47Z,2026-10-19T23:39:35Z,radiantearth,stac-spec,jsignell
+1381,Fix common schema typo,PullRequest,https://github.com/radiantearth/stac-spec/pull/1381,comment,2026-04-02T08:47:44Z,2026-11-20T14:23:54Z,radiantearth,stac-spec,jsignell
+1396,"[RFC] Update extension maturity, ownership and governance",PullRequest,https://github.com/radiantearth/stac-spec/pull/1396,comment,2026-09-29T17:07:09Z,2026-11-27T22:05:41Z,radiantearth,stac-spec,jsignell
 1397,Extension schemas shouldn't unnecessarily require `assets`,Issue,https://github.com/radiantearth/stac-spec/issues/1397,comment,2026-10-01T15:30:54Z,2026-10-19T16:19:02Z,radiantearth,stac-spec,jsignell
 1402,Clarify data value properties,PullRequest,https://github.com/radiantearth/stac-spec/pull/1402,"comment,review",2026-11-02T11:37:51Z,2026-11-04T15:05:40Z,radiantearth,stac-spec,jsignell
 448,Handling STAC extension version upgrades,Issue,https://github.com/stac-utils/pystac/issues/448,comment,2021-06-16T01:35:25Z,2026-11-02T17:07:57Z,stac-utils,pystac,jsignell
@@ -14,6 +26,7 @@ number,title,type,url,engagement_kinds,created_at,updated_at,organization,reposi
 1798,chore: release main,PullRequest,https://github.com/stac-utils/pystac/pull/1798,"comment,review",2026-08-10T15:54:01Z,2026-11-04T16:15:06Z,stac-utils,pystac,jsignell
 1806,perf: asset deepcopy keeps owner,PullRequest,https://github.com/stac-utils/pystac/pull/1806,"comment,review",2026-09-13T11:03:10Z,2026-11-10T18:55:31Z,stac-utils,pystac,jsignell
 1807,feat(sar): updated to SAR STAC Extension v1.3.2,PullRequest,https://github.com/stac-utils/pystac/pull/1807,comment,2026-09-14T09:45:01Z,2026-11-17T10:33:42Z,stac-utils,pystac,jsignell
+1824,Extension package versions do not match their schema versions,Issue,https://github.com/stac-utils/pystac/issues/1824,comment,2026-10-02T14:55:39Z,2026-11-25T15:19:36Z,stac-utils,pystac,jsignell
 1831,fix: address review of band support,PullRequest,https://github.com/stac-utils/pystac/pull/1831,"comment,review",2026-10-17T02:34:57Z,2026-11-04T18:59:06Z,stac-utils,pystac,jsignell
 1832,feat: add band data values and item asset definition bands,PullRequest,https://github.com/stac-utils/pystac/pull/1832,"comment,review",2026-10-17T02:34:59Z,2026-11-04T18:59:42Z,stac-utils,pystac,jsignell
 1833,feat: add helper to migrate extension bands to common bands,PullRequest,https://github.com/stac-utils/pystac/pull/1833,"comment,review",2026-10-17T02:35:01Z,2026-11-04T19:00:10Z,stac-utils,pystac,jsignell
@@ -22,9 +35,10 @@ number,title,type,url,engagement_kinds,created_at,updated_at,organization,reposi
 1847,chore: floor pystac-core at v1.15.2,PullRequest,https://github.com/stac-utils/pystac/pull/1847,"comment,review",2026-10-29T14:23:21Z,2026-10-29T14:29:12Z,stac-utils,pystac,jsignell
 1848,chore: exclude extensions for core package,PullRequest,https://github.com/stac-utils/pystac/pull/1848,"comment,review",2026-10-29T14:35:14Z,2026-10-29T15:02:30Z,stac-utils,pystac,jsignell
 1852,build(deps): bump the actions-deps group across 1 directory with 3 updates,PullRequest,https://github.com/stac-utils/pystac/pull/1852,comment,2026-11-02T14:24:09Z,2026-11-09T14:46:34Z,stac-utils,pystac,jsignell
-1854,Make it easier to turn off auto migration,Issue,https://github.com/stac-utils/pystac/issues/1854,opened,2026-11-06T16:18:06Z,2026-11-06T16:18:06Z,stac-utils,pystac,jsignell
+1854,Make it easier to turn off auto migration,Issue,https://github.com/stac-utils/pystac/issues/1854,opened,2026-11-06T16:18:06Z,2026-12-04T16:10:46Z,stac-utils,pystac,jsignell
 1857,"pystac 1.16.0 needs pystac-ext-* releases that ship `pystac/extensions/json-schema/`, but it declares no minimum versions for them",Issue,https://github.com/stac-utils/pystac/issues/1857,comment,2026-11-18T00:41:08Z,2026-11-19T14:26:43Z,stac-utils,pystac,jsignell
 1859,chore: release main,PullRequest,https://github.com/stac-utils/pystac/pull/1859,"comment,review",2026-11-18T21:21:21Z,2026-11-19T15:59:49Z,stac-utils,pystac,jsignell
+1868,fix: keep query and fragment in relative URL hrefs,PullRequest,https://github.com/stac-utils/pystac/pull/1868,"comment,review",2026-12-01T12:51:54Z,2026-12-01T16:50:05Z,stac-utils,pystac,jsignell
 943,fix: remove pystac[validation] dependency,PullRequest,https://github.com/stac-utils/pystac-client/pull/943,"comment,review",2026-10-19T13:02:51Z,2026-10-19T16:08:46Z,stac-utils,pystac-client,jsignell
 946,release: v0.9.1,PullRequest,https://github.com/stac-utils/pystac-client/pull/946,"comment,review",2026-10-20T16:51:21Z,2026-10-20T21:05:43Z,stac-utils,pystac-client,jsignell
 950,Fix sqlite3 in memory DB usage.,PullRequest,https://github.com/stac-utils/pystac-client/pull/950,"comment,review",2026-10-29T07:01:12Z,2026-10-29T18:22:10Z,stac-utils,pystac-client,jsignell
