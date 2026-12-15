@@ -1,10 +1,10 @@
 number,title,type,url,engagement_kinds,created_at,updated_at,organization,repository,contributor
-32,add jupytergis to environment yaml,PullRequest,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/32,comment,2025-02-07T09:13:14Z,2026-12-10T22:47:22Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
-42,Add icechunk / virtualizarr,PullRequest,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/42,comment,2025-08-05T18:58:19Z,2026-12-08T15:08:58Z,NASA-IMPACT,pangeo-notebook-veda-image,jsignell
-79,Update base image to 2026.10.21,PullRequest,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/79,"comment,review",2026-10-14T18:29:41Z,2026-12-08T15:08:40Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
-82,Include maap jupyter extensions,Issue,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/issues/82,opened,2026-11-05T21:31:29Z,2026-11-05T21:31:29Z,NASA-IMPACT,pangeo-notebook-veda-image,jsignell
-83,Remove packages that are already included,PullRequest,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/83,"comment,review",2026-11-17T20:17:04Z,2026-12-04T15:22:24Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
-85,Update the pangeo image to include Panel fix,Issue,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/issues/85,"comment,opened",2026-12-02T18:43:05Z,2026-12-08T15:05:08Z,NASA-IMPACT,pangeo-notebook-veda-image,jsignell
+32,add jupytergis to environment yaml,PullRequest,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/32,comment,2025-02-07T09:13:14Z,2026-12-10T22:47:22Z,team-odsi,pangeo-notebook-veda-image,wildintellect
+42,Add icechunk / virtualizarr,PullRequest,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/42,comment,2025-08-05T18:58:19Z,2026-12-08T15:08:58Z,team-odsi,pangeo-notebook-veda-image,jsignell
+79,Update base image to 2026.10.21,PullRequest,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/79,"comment,review",2026-10-14T18:29:41Z,2026-12-08T15:08:40Z,team-odsi,pangeo-notebook-veda-image,wildintellect
+82,Include maap jupyter extensions,Issue,https://github.com/team-odsi/pangeo-notebook-veda-image/issues/82,opened,2026-11-05T21:31:29Z,2026-11-05T21:31:29Z,team-odsi,pangeo-notebook-veda-image,jsignell
+83,Remove packages that are already included,PullRequest,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/83,"comment,review",2026-11-17T20:17:04Z,2026-12-04T15:22:24Z,team-odsi,pangeo-notebook-veda-image,wildintellect
+85,Update the pangeo image to include Panel fix,Issue,https://github.com/team-odsi/pangeo-notebook-veda-image/issues/85,"comment,opened",2026-12-02T18:43:05Z,2026-12-08T15:05:08Z,team-odsi,pangeo-notebook-veda-image,jsignell
 1259,Add missing methods to Series,Issue,https://github.com/dask/dask/issues/1259,comment,2016-06-09T04:52:44Z,2026-12-12T17:14:10Z,dask,dask,jsignell
 4855,Flattening Dask Arrays without spreading out chunks,Issue,https://github.com/dask/dask/issues/4855,comment,2019-05-29T15:42:35Z,2026-12-13T23:35:17Z,dask,dask,jsignell
 7639,svd_compressed() fails for complex input,Issue,https://github.com/dask/dask/issues/7639,comment,2021-05-10T11:07:32Z,2026-12-05T20:32:08Z,dask,dask,jsignell

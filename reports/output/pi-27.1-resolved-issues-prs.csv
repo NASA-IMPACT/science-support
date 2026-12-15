@@ -1,10 +1,10 @@
 number,title,type,state,author,url,created_at,updated_at,organization,repository,contributor
 578,OGC,PR,closed,grallewellyn,https://github.com/MAAP-Project/maap-documentation/pull/578,2026-05-06T21:59:51Z,2026-12-07T21:52:53Z,MAAP-Project,maap-documentation,HarshiniGirish
 600,"first pass of migrating to MyST / Jupyterbook, moving to MyST structure",PR,closed,batpad,https://github.com/MAAP-Project/maap-documentation/pull/600,2026-09-11T06:43:45Z,2026-11-23T23:44:05Z,MAAP-Project,maap-documentation,HarshiniGirish
-32,add jupytergis to environment yaml,PR,closed,batpad,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/32,2025-02-07T09:13:14Z,2026-12-10T22:47:22Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
-79,Update base image to 2026.10.21,PR,closed,jsignell,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/79,2026-10-14T18:29:41Z,2026-12-08T15:08:40Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
-83,Remove packages that are already included,PR,closed,jsignell,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/83,2026-11-17T20:17:04Z,2026-12-04T15:22:24Z,NASA-IMPACT,pangeo-notebook-veda-image,wildintellect
-85,Update the pangeo image to include Panel fix,Issue,closed,jsignell,https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/issues/85,2026-12-02T18:43:05Z,2026-12-08T15:05:08Z,NASA-IMPACT,pangeo-notebook-veda-image,jsignell
+32,add jupytergis to environment yaml,PR,closed,batpad,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/32,2025-02-07T09:13:14Z,2026-12-10T22:47:22Z,team-odsi,pangeo-notebook-veda-image,wildintellect
+79,Update base image to 2026.10.21,PR,closed,jsignell,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/79,2026-10-14T18:29:41Z,2026-12-08T15:08:40Z,team-odsi,pangeo-notebook-veda-image,wildintellect
+83,Remove packages that are already included,PR,closed,jsignell,https://github.com/team-odsi/pangeo-notebook-veda-image/pull/83,2026-11-17T20:17:04Z,2026-12-04T15:22:24Z,team-odsi,pangeo-notebook-veda-image,wildintellect
+85,Update the pangeo image to include Panel fix,Issue,closed,jsignell,https://github.com/team-odsi/pangeo-notebook-veda-image/issues/85,2026-12-02T18:43:05Z,2026-12-08T15:05:08Z,team-odsi,pangeo-notebook-veda-image,jsignell
 680,Pin to pip>=26.2.2,PR,closed,weiji14,https://github.com/pangeo-data/pangeo-docker-images/pull/680,2026-10-21T09:14:58Z,2026-10-21T15:31:00Z,pangeo-data,pangeo-docker-images,jsignell
 681,Add libgdal-jp2openjpeg driver to pangeo-notebook,PR,closed,weiji14,https://github.com/pangeo-data/pangeo-docker-images/pull/681,2026-10-27T22:38:56Z,2026-12-03T18:00:01Z,pangeo-data,pangeo-docker-images,jsignell
 682,Update pangeo-notebook metapackage version to 2026.10.29 + tensorflow x86_64_v2,PR,closed,pangeo-bot,https://github.com/pangeo-data/pangeo-docker-images/pull/682,2026-10-30T00:22:06Z,2026-12-02T15:28:05Z,pangeo-data,pangeo-docker-images,jsignell

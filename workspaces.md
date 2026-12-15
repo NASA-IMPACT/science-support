@@ -38,7 +38,7 @@ flowchart LR
     style n10 fill:#C8E6C9
     style n20 fill:#C8E6C9
     style n12 fill:#C8E6C9
-    click n9 "https://github.com/NASA-IMPACT/pangeo-notebook-veda-image"
+    click n9 "https://github.com/team-odsi/pangeo-notebook-veda-image"
     click n10 "https://github.com/MAAP-Project/maap-workspaces/tree/main/base_images/2i2c/pangeo"
     click n12 "https://github.com/MAAP-Project/maap-workspaces/tree/main/base_images/2i2c/r"
     click n14 "https://github.com/MAAP-Project/maap-workspaces/tree/main/base_images/2i2c/isce3"
