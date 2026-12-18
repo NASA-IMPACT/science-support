@@ -1,8 +1,8 @@
 site_name: Science Support
-repo_name: NASA-IMPACT/science-support
+repo_name: team-odsi/science-support
 site_author: Science Support Team
 docs_dir: docs
-site_url: !ENV [READTHEDOCS_CANONICAL_URL, 'https://nasa-impact.github.io/science-support/']
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, 'https://team-odsi.github.io/science-support/']
 
 extra:
   version:
